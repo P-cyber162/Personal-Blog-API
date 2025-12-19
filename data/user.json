@@ -1,0 +1,20 @@
+[
+  {
+    "username": "prinz",
+    "email": "prinz@example.com",
+    "password": "$2b$10$eW5ZVjFjG5rYhKqM0Pj1KuKxL0zYq3B1F7XQJpH3t9V6XH5uE2ZpS", 
+    "role": "user"
+  },
+  {
+    "username": "adminuser",
+    "email": "admin@example.com",
+    "password": "$2b$10$Xz8QeF2yV1RrZQf7v8G9huE3KpR1M1cO6D4Bv8Y7dJ2pT1nL3sE8W", 
+    "role": "admin"
+  },
+  {
+    "username": "johndoe",
+    "email": "johndoe@example.com",
+    "password": "$2b$10$M3t2V8dF1RrL1G9hF6jQ9YeH5Xo2L7sZ4G2K8V6nR5fU1qB9cP0XK", 
+    "role": "user"
+  }
+]

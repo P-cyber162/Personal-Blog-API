@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Getting Started with Node.js",
+    "content": "Node.js is a JavaScript runtime built on Chrome's V8 engine. It allows you to build scalable backend applications.",
+    "author": "Sam Smith",
+    "createdAt": "2025-12-16T10:00:00Z",
+    "updatedAt": "2025-12-16T10:00:00Z"
+  },
+  {
+    "title": "Understanding REST APIs",
+    "content": "REST stands for Representational State Transfer. It's a set of rules for creating scalable APIs.",
+    "author": "Kevin Stewart",
+    "createdAt": "2025-12-15T15:30:00Z",
+    "updatedAt": "2025-12-15T15:30:00Z"
+  },
+  {
+    "title": "Intro to JWT Authentication",
+    "content": "JWT (JSON Web Token) is a compact, URL-safe way to represent claims between two parties. It's commonly used for authentication in APIs.",
+    "author": "Prinz Anaxy",
+    "createdAt": "2025-12-14T12:20:00Z",
+    "updatedAt": "2025-12-14T12:20:00Z"
+  }
+]

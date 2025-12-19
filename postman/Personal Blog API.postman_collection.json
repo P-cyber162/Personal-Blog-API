@@ -1,0 +1,415 @@
+{
+	"info": {
+		"_postman_id": "d988e516-1e60-4d6c-95d7-fa6433a77c48",
+		"name": "Personal Blog API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49010749",
+		"_collection_link": "https://anakwaprince204-9892628.postman.co/workspace/Prince-Anakwa's-Workspace~ca5f0e1c-8655-4421-84cb-a10bee3ccaf2/collection/49010749-d988e516-1e60-4d6c-95d7-fa6433a77c48?action=share&source=collection_link&creator=49010749"
+	},
+	"item": [
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "SignUp User",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"prinz\",\r\n    \"email\": \"prinz@example.com\",\r\n    \"password\": \"$2b$10$eW5ZVjFjG5rYhKqM0Pj1KuKxL0zYq3B1F7XQJpH3t9V6XH5uE2ZpS\",\r\n    \"confirmPassword\": \"$2b$10$eW5ZVjFjG5rYhKqM0Pj1KuKxL0zYq3B1F7XQJpH3t9V6XH5uE2ZpS\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/auth/signup",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"signup"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login User",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTQyNywiZXhwIjoxNzY2MTEyNjI3fQ.emExnZ1nxKfIofBYHseY8MoD2ACoLn-xq_PC-ykIUCI",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"prinz@example.com\",\r\n    \"password\": \"$2b$10$eW5ZVjFjG5rYhKqM0Pj1KuKxL0zYq3B1F7XQJpH3t9V6XH5uE2ZpS\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/auth/login",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Blogs",
+			"item": [
+				{
+					"name": "Create Blog",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTcwNiwiZXhwIjoxNzY2MTEyOTA2fQ.jm8uxa5iYUxa3yFTrc3qv6goOnJt5jYsknXZu2ncDQM",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"title\": \"My Third Blog Post\",\r\n  \"content\": \"This is the content of my third blog post. Testing hiding the authorId field.\"\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Blog",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTcwNiwiZXhwIjoxNzY2MTEyOTA2fQ.jm8uxa5iYUxa3yFTrc3qv6goOnJt5jYsknXZu2ncDQM",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs/6944ab6809b9fe16a631ed65",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs",
+								"6944ab6809b9fe16a631ed65"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Blogs",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTcwNiwiZXhwIjoxNzY2MTEyOTA2fQ.jm8uxa5iYUxa3yFTrc3qv6goOnJt5jYsknXZu2ncDQM",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTcwNiwiZXhwIjoxNzY2MTEyOTA2fQ.jm8uxa5iYUxa3yFTrc3qv6goOnJt5jYsknXZu2ncDQM",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"title\": \"Updated Blog Title\",\r\n  \"content\": \"This is the updated content of my first blog post.\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs/6944ab6809b9fe16a631ed65",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs",
+								"6944ab6809b9fe16a631ed65"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Blog",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTcwNiwiZXhwIjoxNzY2MTEyOTA2fQ.jm8uxa5iYUxa3yFTrc3qv6goOnJt5jYsknXZu2ncDQM",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"title\": \"Updated Blog Title\",\r\n  \"content\": \"This is the updated content of my first blog post.\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs/6944ab6809b9fe16a631ed65",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs",
+								"6944ab6809b9fe16a631ed65"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Blog",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NDRhMTUzNThiMTk3MzQ5MjI2MTQwMCIsImlhdCI6MTc2NjEwNTcwNiwiZXhwIjoxNzY2MTEyOTA2fQ.jm8uxa5iYUxa3yFTrc3qv6goOnJt5jYsknXZu2ncDQM",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs/6944b2078c77852f8d5c608b",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs",
+								"6944b2078c77852f8d5c608b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Public User View",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:3000/api/v1/blogs/public",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"blogs",
+								"public"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				}
+			]
+		}
+	]
+}
